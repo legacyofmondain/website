@@ -4,10 +4,303 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>website</title>
+    <meta
+      name="description"
+      content="Legacy of Mondain — an open-source Ultima Online freeshard with full Mondain's Legacy support, faithful to publish 43."
+    />
+    <title>Legacy of Mondain</title>
+    <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <div id="app"></div>
-    <script type="module" src="/src/main.ts"></script>
+    <div id="app">
+      <header class="masthead">
+        <h1>Legacy of Mondain</h1>
+      </header>
+
+      <section>
+        <p class="objective">
+          A journey back to Britannia free of the influence of Mythic Entertainment and Broadsword —
+          and then beyond anything EA itself ever shipped, built in the open and shaped by its
+          community.
+        </p>
+      </section>
+
+      <section>
+        <h2>How we intend to do it</h2>
+        <ul class="pillars">
+          <li>
+            <strong>Open Source</strong>
+            <p>
+              Open-source freeshard — every system is inspectable, forkable and yours to improve.
+            </p>
+          </li>
+          <li>
+            <strong>ModernUO</strong>
+            <p>Sharing our efforts to improve server emulation with the ModernUO community.</p>
+          </li>
+          <li>
+            <strong>Publish 43</strong>
+            <p>Faithfully emulating publish 43, before the influence of Mythic and Broadsword.</p>
+          </li>
+          <li>
+            <strong>Client 5.0.9.1</strong>
+            <p>Every fork contains adjustments to support the original client.</p>
+          </li>
+          <li>
+            <strong>Mondain's Legacy</strong>
+            <p>
+              Full Mondain's Legacy support with extra features and quality-of-life improvements.
+            </p>
+          </li>
+          <li>
+            <strong>Fair Play</strong>
+            <p>Actively preventing bots, scripters and unattended farming that ruins the game.</p>
+          </li>
+          <li>
+            <strong>Era Consistency</strong>
+            <p>
+              Keeping the client consistent with the era and disabling features that break
+              immersion.
+            </p>
+          </li>
+          <li>
+            <strong>Nostalgia</strong>
+            <p>
+              Players may use the original and Third Dawn clients for purely nostalgic purposes.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Why contribute here</h2>
+        <p class="section-note">
+          Two respected shards already serve the Mondain's Legacy era —
+          <a href="https://www.uogdemise.com/" target="_blank" rel="noopener">UOG Demise</a>
+          and
+          <a href="https://www.uocrossroads.net/" target="_blank" rel="noopener">The Crossroads</a>
+          — and each has earned its community. What nobody offers yet is a shard whose code you can
+          actually stand on. That's the gap we're here to close, and it's why your work here
+          outlives your time here.
+        </p>
+        <div class="compare">
+          <table>
+            <thead>
+              <tr>
+                <th scope="col"></th>
+                <th scope="col">Legacy of Mondain</th>
+                <th scope="col">UOG Demise</th>
+                <th scope="col">The Crossroads</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Shard code</th>
+                <td>Fully open source — read it, fork it, change it</td>
+                <td>Not published</td>
+                <td>Not published</td>
+              </tr>
+              <tr>
+                <th scope="row">Era fidelity</th>
+                <td>Strict publish 43 emulation</td>
+                <td>ML-era gameplay with extras and custom playstyles, but missing content</td>
+                <td>Full ML with quality-of-life features from later eras</td>
+              </tr>
+              <tr>
+                <th scope="row">Client era</th>
+                <td>
+                  Our own era-accurate ClassicUO fork — built for 5.0.9.1 and Third Dawn, nothing
+                  newer leaks in
+                </td>
+                <td>Official unmodified classic client from a later expansion, inconsistent</td>
+                <td>
+                  Several unofficial clients including the official from a later expansion,
+                  inconsistent
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Emulation work</th>
+                <td>
+                  Emulation improvements shared upstream with ModernUO for everyone. Custom features
+                  live in the ModernUO fork.
+                </td>
+                <td>Private, in-house development</td>
+                <td>Private, in-house development</td>
+              </tr>
+              <tr>
+                <th scope="row">Who builds it</th>
+                <td>Anyone — closed systems stay closed, this one doesn't</td>
+                <td>An established staff team</td>
+                <td>One well-known community maintainer</td>
+              </tr>
+              <tr>
+                <th scope="row">Population</th>
+                <td>Brand new - No population yet!</td>
+                <td>Large: ≈500–600 online daily (uoservers.com, Dec 2026)</td>
+                <td>Small: ≈40 online daily (uoservers.com, Dec 2026)</td>
+              </tr>
+              <tr>
+                <th scope="row">What players report</th>
+                <td>Nothing yet</td>
+                <td>
+                  Latency and PvP-balance threads on its own forums; its OSI-style ruleset divides
+                  opinion
+                </td>
+                <td>
+                  A quiet world at ~40 concurrent, and no public reviews on the major shard listings
+                  yet
+                </td>
+              </tr>
+              <tr>
+                <th scope="row">Automation</th>
+                <td>
+                  Bots, scripters and unattended farming are actively kept out — the fair-play
+                  pillar above
+                </td>
+                <td>
+                  Unattended or heavy bot/macro loops rather than basic quality-of-life client
+                  helpers
+                </td>
+                <td>No public record either way on major listings</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2>The client, as it was</h2>
+        <p class="section-note">
+          Recent client builds carry features Britannia never had in 2005 — buttons that don't
+          belong, menus from games that came later. Our ClassicUO fork is stripped back to what the
+          5.0.9.1 client actually was, and the differences are felt everywhere:
+        </p>
+        <ul class="pillars era">
+          <li>
+            <figure class="shot">
+              <img
+                src="/src/assets/screenshots/intro-video-restored.jpg"
+                alt="The restored intro video, showing Mondain's fortress with subtitled narration"
+                width="720"
+                height="539"
+                loading="lazy"
+              />
+            </figure>
+            <strong>Restored intro</strong>
+            <p>The Origin and EA logos, and the intro video — subtitled — play again.</p>
+          </li>
+          <li>
+            <figure class="shot">
+              <img
+                src="/src/assets/screenshots/splash-screen-restored.jpg"
+                alt="The classic Ultima Online Mondain's Legacy splash screen"
+                width="720"
+                height="539"
+                loading="lazy"
+              />
+            </figure>
+            <strong>Original splash</strong>
+            <p>The classic splash screen loads first, as your memory says it should.</p>
+          </li>
+          <li>
+            <figure class="shot">
+              <img
+                src="/src/assets/screenshots/improved-character-creation.jpg"
+                alt="Character creation with hair style, skin and random clothing colors"
+                width="720"
+                height="540"
+                loading="lazy"
+              />
+            </figure>
+            <strong>Honest characters</strong>
+            <p>
+              New characters get random clothing and hair colors and styles that make sense! No more
+              newly created characters with the same look!
+            </p>
+          </li>
+          <li>
+            <figure class="shot">
+              <img
+                src="/src/assets/screenshots/old-haven-cleaned-top-bar.jpg"
+                alt="Old Haven with a cleaned top bar — no stats, debug or broken buttons"
+                width="960"
+                height="402"
+                loading="lazy"
+              />
+            </figure>
+            <strong>Clean top bar, Old Haven back</strong>
+            <p>No stats, debug and non-working <code>&lt;?&gt;</code> button cluttering the bar.</p>
+          </li>
+          <li>
+            <figure class="shot">
+              <img
+                src="/src/assets/screenshots/options-era-style-with-stats.jpg"
+                alt="Options screen in the era's gray stone style, with the new Stats section open"
+                width="720"
+                height="516"
+                loading="lazy"
+              />
+            </figure>
+            <strong>Old-style options</strong>
+            <p>
+              An options screen matching the original client gumps style, with a stats section that
+              tells you more than the old debug and connection buttons did — and macro actions show
+              no options from later clients.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Third Dawn, kept alive</h2>
+        <p class="section-note">
+          Nostalgia is part of the deal — the original and Third Dawn clients still connect, so you
+          can see Britannia through whichever era's eyes you fell in love with.
+        </p>
+        <div class="dawn-gallery">
+          <figure>
+            <img
+              src="/src/assets/screenshots/third-dawn-client-1.jpg"
+              alt="The Third Dawn client in-game, with its era-styled paper journal and status gump"
+              width="1040"
+              height="495"
+              loading="lazy"
+            />
+          </figure>
+          <figure>
+            <img
+              src="/src/assets/screenshots/third-dawn-client-2.jpg"
+              alt="Another view of Britannia through the Third Dawn client"
+              width="1040"
+              height="495"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section class="join">
+        <h2>The forge is open</h2>
+        <p class="section-note">
+          Whether you write code, hunt era inaccuracies, patch the original client, or simply play
+          with an honest heart — the shard is built from people who show up.
+        </p>
+        <div class="cta">
+          <a href="https://github.com/legacyofmondain" target="_blank" rel="noopener"
+            >Contribute on GitHub</a
+          >
+          <!-- <a href="#" rel="noopener">Join the Discord</a> -->
+        </div>
+      </section>
+
+      <footer>
+        <p class="attribution">
+          Artwork © 2005 Electronic Arts Inc.
+          <cite>Ultima Online</cite> and <cite>Mondain's Legacy</cite> are trademarks of Electronic
+          Arts. This is a non-commercial fan project, unaffiliated with EA. Other shards are named
+          respectfully for comparison. Art sourced via the Codex of Ultima Wisdom wiki.
+        </p>
+      </footer>
+    </div>
   </body>
 </html>

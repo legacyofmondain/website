@@ -1,0 +1,47 @@
+name: Deploy
+
+# Build the site and upload it to Hetzner Webhosting over SFTP.
+# Required GitHub repository secrets:
+#   SFTP_HOST — the SSH/SFTP host shown in konsoleH (e.g. wwwXXX.your-hosting-server.de)
+#   SFTP_USER — the SSH/SFTP username shown in konsoleH
+#   SFTP_KEY  — the private key whose public half is registered in konsoleH
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+concurrency:
+  group: deploy
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 12.29.0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build
+        run: pnpm build
+
+      - name: Deploy to Hetzner
+        uses: wlixcc/SFTP-Deploy-Action@v1.2.4
+        with:
+          username: ${{ secrets.SFTP_USER }}
+          server: ${{ secrets.SFTP_HOST }}
+          ssh_private_key: ${{ secrets.SFTP_KEY }}
+          local_path: dist/*
+          remote_path: ./public_html/
+          sftp_only: true
+          delete_remote_files: false

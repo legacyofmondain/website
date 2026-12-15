@@ -1,10 +1,10 @@
 name: Deploy
 
-# Build the site and upload it to Hetzner Webhosting over SFTP.
+# Build the site and mirror it to Hetzner Webhosting over SFTP (lftp).
 # Required GitHub repository secrets:
 #   SFTP_HOST     — the SSH/SFTP host shown in konsoleH (e.g. wwwXXX.your-hosting-server.de)
 #   SFTP_USER     — the SSH/SFTP username shown in konsoleH
-#   SFTP_PASSWORD — the account's SSH/SFTP password
+#   SFTP_PASSWORD — the account's SSH/SFTP password (special characters are fine)
 on:
   push:
     branches: [main]
@@ -36,12 +36,12 @@ jobs:
         run: pnpm build
 
       - name: Deploy to Hetzner
-        uses: wlixcc/SFTP-Deploy-Action@v1.2.4
-        with:
-          username: ${{ secrets.SFTP_USER }}
-          server: ${{ secrets.SFTP_HOST }}
-          password: ${{ secrets.SFTP_PASSWORD }}
-          local_path: dist/*
-          remote_path: ./public_html/
-          sftp_only: true
-          delete_remote_files: false
+        env:
+          SFTP_USER: ${{ secrets.SFTP_USER }}
+          SFTP_HOST: ${{ secrets.SFTP_HOST }}
+          LFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+          lftp -u "$SFTP_USER" --env-password sftp://"$SFTP_HOST" \
+            -e "set sftp:auto-confirm yes; set net:max-retries 2; \
+                mirror -R --delete --verbose dist/ ./public_html/; bye"

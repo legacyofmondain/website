@@ -16,16 +16,20 @@
   --green-deep: #121906;
   --gold: #c9a227;
 
+  /* The green used in gradients — emerald, distinct from the key-art olive above */
+  --grad-green: #06402b;
+  --grad-green-deep: #022419;
+
   /* The workhorse gradients */
-  --grad-accent: linear-gradient(135deg, var(--yellow), var(--green));
+  --grad-accent: linear-gradient(135deg, var(--yellow), var(--grad-green));
   --grad-line: linear-gradient(
     90deg,
     transparent,
-    var(--green) 35%,
+    var(--grad-green) 35%,
     var(--yellow) 70%,
     transparent
   );
-  --grad-frame: linear-gradient(135deg, var(--yellow-deep), var(--green-deep));
+  --grad-frame: linear-gradient(135deg, var(--yellow-deep), var(--grad-green-deep));
 
   --display: "Ultima Online Border", "Uncial Antiqua", serif;
   --serif: Georgia, "Iowan Old Style", "Palatino Linotype", serif;
@@ -47,6 +51,10 @@
     --green: #94b35a;
     --green-deep: #5f7d33;
     --gold: #b8942e;
+
+    /* Dark parchment needs the gradient green lifted to stay legible */
+    --grad-green: #2e7a60;
+    --grad-green-deep: #1f5c46;
   }
 }
 
@@ -87,6 +95,38 @@ body {
   @media (max-width: 640px) {
     padding: 3.5rem 1rem 2.5rem;
     gap: 2.75rem;
+  }
+}
+
+/* ---------- Construction banner ---------- */
+
+.construction {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem 0.9rem;
+  margin: 0;
+  padding: 0.9rem 1.5rem;
+  border: 1px solid;
+  border-image: var(--grad-frame) 1;
+  background: linear-gradient(
+    160deg,
+    color-mix(in srgb, var(--yellow) 24%, var(--parchment)),
+    var(--parchment-deep)
+  );
+  text-align: center;
+  font-size: 1rem;
+
+  .sign {
+    font-size: 1.75rem;
+    line-height: 1;
+  }
+
+  strong {
+    font-variant: small-caps;
+    letter-spacing: 0.05em;
+    color: var(--yellow-deep);
   }
 }
 
@@ -136,7 +176,12 @@ h1 {
      them — otherwise the solid dark green above keeps the text readable */
   @supports (-webkit-background-clip: text) or (background-clip: text) {
     color: transparent;
-    background: linear-gradient(115deg, var(--yellow-deep) 5%, var(--yellow) 40%, var(--green) 90%);
+    background: linear-gradient(
+      115deg,
+      var(--yellow-deep) 5%,
+      var(--yellow) 40%,
+      var(--grad-green) 90%
+    );
     background-clip: text;
     -webkit-background-clip: text;
   }
@@ -248,6 +293,12 @@ h2 {
       margin-right: 0.5em;
     }
   }
+
+  .pillar-emoji {
+    font-size: 2.5rem;
+    line-height: 1;
+    text-align: center;
+  }
 }
 
 /* The client-restoration grid: tighter tiles, golden diamonds, screenshots */
@@ -277,9 +328,10 @@ h2 {
   }
 }
 
-/* ---------- Third Dawn gallery ---------- */
+/* ---------- Screenshot galleries (Third Dawn, restored towns) ---------- */
 
-.dawn-gallery {
+.dawn-gallery,
+.towns-gallery {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(26rem, 100%), 1fr));
   gap: 1.25rem;
@@ -297,6 +349,11 @@ h2 {
       outline-offset: 3px;
     }
   }
+}
+
+.towns-gallery {
+  /* three equal shots per row where they fit */
+  grid-template-columns: repeat(auto-fit, minmax(min(22rem, 100%), 1fr));
 }
 
 /* ---------- Comparison ---------- */
@@ -323,7 +380,7 @@ h2 {
   }
 
   thead th {
-    background: var(--grad-accent);
+    background: var(--yellow);
     color: #241a08;
     font-variant: small-caps;
     letter-spacing: 0.05em;

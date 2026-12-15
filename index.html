@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Legacy of Mondain — an open-source Ultima Online freeshard with full Mondain's Legacy support, faithful to publish 43."
+      content="Legacy of Mondain — an open-source Ultima Online freeshard with full Mondain's Legacy support, faithful to Publish 43."
     />
     <title>Legacy of Mondain</title>
     <link rel="stylesheet" href="/src/style.css" />
@@ -25,48 +25,54 @@
         </p>
       </section>
 
+      <p class="construction">
+        <span class="sign" aria-hidden="true">🚧</span>
+        <span
+          ><strong>Under construction</strong> — the shard is not online yet. This site is just the
+          front door of a forge that is still burning.</span
+        >
+      </p>
+
       <section>
         <h2>How we intend to do it</h2>
         <ul class="pillars">
           <li>
-            <strong>Open Source</strong>
+            <span class="pillar-emoji" aria-hidden="true">🤝</span>
+            <strong>Altruism</strong>
+            <p>Every system is inspectable and yours to improve.</p>
+            <p>We share our efforts to improve server emulation with the ModernUO community.</p>
+          </li>
+          <li>
+            <span class="pillar-emoji" aria-hidden="true">🧝</span>
+            <strong>Mondain's Legacy &amp; Publish 43 Recreation</strong>
             <p>
-              Open-source freeshard — every system is inspectable, forkable and yours to improve.
+              Emulating it faithfully — before the influence of Mythic and Broadsword made the game
+              even more inconsistent.
             </p>
-          </li>
-          <li>
-            <strong>ModernUO</strong>
-            <p>Sharing our efforts to improve server emulation with the ModernUO community.</p>
-          </li>
-          <li>
-            <strong>Publish 43</strong>
-            <p>Faithfully emulating publish 43, before the influence of Mythic and Broadsword.</p>
-          </li>
-          <li>
-            <strong>Client 5.0.9.1</strong>
-            <p>Every fork contains adjustments to support the original client.</p>
-          </li>
-          <li>
-            <strong>Mondain's Legacy</strong>
             <p>
               Full Mondain's Legacy support with extra features and quality-of-life improvements.
             </p>
           </li>
           <li>
+            <span class="pillar-emoji" aria-hidden="true">⚖️</span>
             <strong>Fair Play</strong>
-            <p>Actively preventing bots, scripters and unattended farming that ruins the game.</p>
-          </li>
-          <li>
-            <strong>Era Consistency</strong>
             <p>
-              Keeping the client consistent with the era and disabling features that break
-              immersion.
+              Actively keeping out the bots, scripters and unattended farming that ruin the game.
             </p>
           </li>
           <li>
-            <strong>Nostalgia</strong>
+            <span class="pillar-emoji" aria-hidden="true">🖥️</span>
+            <strong>Client 5.0.9.1</strong>
+            <p>Server emulation through ModernUO, adjusted to support the original client.</p>
             <p>
               Players may use the original and Third Dawn clients for purely nostalgic purposes.
+            </p>
+          </li>
+          <li>
+            <span class="pillar-emoji" aria-hidden="true">🕰️</span>
+            <strong>Modern Client with Era Consistency</strong>
+            <p>
+              Keeping ClassicUO consistent with the era and disabling features that break immersion.
             </p>
           </li>
         </ul>
@@ -95,26 +101,33 @@
             </thead>
             <tbody>
               <tr>
-                <th scope="row">Shard code</th>
-                <td>Fully open source — read it, fork it, change it</td>
+                <th scope="row">Source code</th>
+                <td>Open-source</td>
                 <td>Not published</td>
                 <td>Not published</td>
               </tr>
               <tr>
                 <th scope="row">Era fidelity</th>
-                <td>Strict publish 43 emulation</td>
-                <td>ML-era gameplay with extras and custom playstyles, but missing content</td>
-                <td>Full ML with quality-of-life features from later eras</td>
+                <td>
+                  Proper Publish 43 emulation, with quality-of-life improvements and extras added
+                </td>
+                <td>
+                  Extras and custom playstyles added, but missing content from the Mondain's Legacy
+                  expansion
+                </td>
+                <td>Full Mondain's Legacy support with quality-of-life features from later eras</td>
               </tr>
               <tr>
                 <th scope="row">Client era</th>
                 <td>
-                  Our own era-accurate ClassicUO fork — built for 5.0.9.1 and Third Dawn, nothing
-                  newer leaks in
+                  Our own era-accurate ClassicUO fork — built for 5.0.9.1, nothing newer leaks in
                 </td>
-                <td>Official unmodified classic client from a later expansion, inconsistent</td>
                 <td>
-                  Several unofficial clients including the official from a later expansion,
+                  The official, unmodified classic client from a later expansion, showing components
+                  that don't belong in the era
+                </td>
+                <td>
+                  Several unofficial clients, including the official one from a later expansion —
                   inconsistent
                 </td>
               </tr>
@@ -129,13 +142,13 @@
               </tr>
               <tr>
                 <th scope="row">Who builds it</th>
-                <td>Anyone — closed systems stay closed, this one doesn't</td>
+                <td>Anyone</td>
                 <td>An established staff team</td>
                 <td>One well-known community maintainer</td>
               </tr>
               <tr>
                 <th scope="row">Population</th>
-                <td>Brand new - No population yet!</td>
+                <td>Brand new — no population yet!</td>
                 <td>Large: ≈500–600 online daily (uoservers.com, Dec 2026)</td>
                 <td>Small: ≈40 online daily (uoservers.com, Dec 2026)</td>
               </tr>
@@ -158,10 +171,12 @@
                   pillar above
                 </td>
                 <td>
-                  Unattended or heavy bot/macro loops rather than basic quality-of-life client
-                  helpers
+                  Heavy, unattended bot/macro usage rather than basic quality-of-life client helpers
                 </td>
-                <td>No public record either way on major listings</td>
+                <td>
+                  Nothing known publicly — but it runs ModernUO, so our automation-prevention work
+                  could be put to use there
+                </td>
               </tr>
             </tbody>
           </table>
@@ -179,19 +194,6 @@
           <li>
             <figure class="shot">
               <img
-                src="/src/assets/screenshots/intro-video-restored.jpg"
-                alt="The restored intro video, showing Mondain's fortress with subtitled narration"
-                width="720"
-                height="539"
-                loading="lazy"
-              />
-            </figure>
-            <strong>Restored intro</strong>
-            <p>The Origin and EA logos, and the intro video — subtitled — play again.</p>
-          </li>
-          <li>
-            <figure class="shot">
-              <img
                 src="/src/assets/screenshots/splash-screen-restored.jpg"
                 alt="The classic Ultima Online Mondain's Legacy splash screen"
                 width="720"
@@ -199,8 +201,20 @@
                 loading="lazy"
               />
             </figure>
-            <strong>Original splash</strong>
-            <p>The classic splash screen loads first, as your memory says it should.</p>
+            <figure class="shot">
+              <img
+                src="/src/assets/screenshots/intro-video-restored.jpg"
+                alt="The restored intro video, showing Mondain's fortress with subtitled narration"
+                width="720"
+                height="539"
+                loading="lazy"
+              />
+            </figure>
+            <strong>Restored intro &amp; splash</strong>
+            <p>
+              The classic splash screen loads first, and the Origin and EA logos with the intro
+              video — subtitled — play again, exactly as memory says they should.
+            </p>
           </li>
           <li>
             <figure class="shot">
@@ -212,26 +226,23 @@
                 loading="lazy"
               />
             </figure>
-            <strong>Honest characters</strong>
+            <strong>Varied new characters</strong>
             <p>
-              New characters get random clothing and hair colors and styles that make sense! No more
-              newly created characters with the same look!
+              New characters get random clothing and hair colors and styles that make sense — no
+              more identical-looking newcomers!
             </p>
           </li>
           <li>
             <figure class="shot">
               <img
-                src="/src/assets/screenshots/old-haven-cleaned-top-bar.jpg"
-                alt="Old Haven with a cleaned top bar — no stats, debug or broken buttons"
-                width="960"
-                height="402"
+                src="/src/assets/screenshots/cleaned-top-bar.png"
+                alt="The cleaned top bar — only World Map, Map, Character, Inventory, Journal, Chat
+                  and Help buttons remain"
+                width="1319"
+                height="56"
                 loading="lazy"
               />
             </figure>
-            <strong>Clean top bar, Old Haven back</strong>
-            <p>No stats, debug and non-working <code>&lt;?&gt;</code> button cluttering the bar.</p>
-          </li>
-          <li>
             <figure class="shot">
               <img
                 src="/src/assets/screenshots/options-era-style-with-stats.jpg"
@@ -241,21 +252,59 @@
                 loading="lazy"
               />
             </figure>
-            <strong>Old-style options</strong>
+            <strong>Clean top bar &amp; old-style options</strong>
             <p>
-              An options screen matching the original client gumps style, with a stats section that
-              tells you more than the old debug and connection buttons did — and macro actions show
-              no options from later clients.
+              The top bar is cleaned of stats, debug and the non-working <code>&lt;?&gt;</code>
+              button — and the options screen matches the original client gumps style, with a stats
+              section that tells you more than the old debug and connection buttons did. Macro
+              actions show no options from later clients.
             </p>
           </li>
         </ul>
       </section>
 
       <section>
-        <h2>Third Dawn, kept alive</h2>
+        <h2>The towns, as they were</h2>
         <p class="section-note">
-          Nostalgia is part of the deal — the original and Third Dawn clients still connect, so you
-          can see Britannia through whichever era's eyes you fell in love with.
+          Old Haven, Magincia and Luna come back with their era maps and NPCs restored — the exact
+          Britannia that Publish 43 shipped, ready to walk again.
+        </p>
+        <div class="towns-gallery">
+          <figure>
+            <img
+              src="/src/assets/screenshots/old-haven.jpg"
+              alt="Old Haven restored — the stone keep with its rugs, banners, ankh statue and fountain"
+              width="1200"
+              height="729"
+              loading="lazy"
+            />
+          </figure>
+          <figure>
+            <img
+              src="/src/assets/screenshots/old-magincia.jpg"
+              alt="Magincia restored — the sandstone mansion and its halls as the era left them"
+              width="1200"
+              height="729"
+              loading="lazy"
+            />
+          </figure>
+          <figure>
+            <img
+              src="/src/assets/screenshots/old-luna.jpg"
+              alt="Luna restored — the market square with its vendors and guildmistresses"
+              width="1200"
+              height="734"
+              loading="lazy"
+            />
+          </figure>
+        </div>
+      </section>
+
+      <section>
+        <h2>Third Dawn client, kept alive</h2>
+        <p class="section-note">
+          Nostalgia is part of the deal, even if Third Dawn wasn't loved by most — the original and
+          Third Dawn clients still connect, so you can see Britannia the way players did back then.
         </p>
         <div class="dawn-gallery">
           <figure>

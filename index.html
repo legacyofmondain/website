@@ -2,50 +2,119 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
     <!-- Query string busts aggressive favicon caches after the ankh was added. -->
     <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=2" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0b0e07" />
     <meta
       name="description"
       content="Legacy of Mondain — an open-source Ultima Online freeshard with full Mondain's Legacy support, faithful to Publish 43."
     />
     <title>Legacy of Mondain</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="/src/style.css" />
   </head>
   <body>
-    <div id="app">
-      <header class="masthead">
-        <h1>Legacy of Mondain</h1>
-      </header>
+    <header class="nav">
+      <div class="container nav__inner">
+        <a class="nav__brand" href="#top">
+          <img src="/favicon.svg" alt="" width="28" height="28" />
+          Legacy of Mondain
+        </a>
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+          aria-controls="nav-links"
+        >
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true">
+            <path
+              fill="currentColor"
+              d="M1 2.75A.75.75 0 0 1 1.75 2h12.5a.75.75 0 0 1 0 1.5H1.75A.75.75 0 0 1 1 2.75Zm0 5A.75.75 0 0 1 1.75 7h12.5a.75.75 0 0 1 0 1.5H1.75A.75.75 0 0 1 1 7.75Zm0 5A.75.75 0 0 1 1.75 12h12.5a.75.75 0 0 1 0 1.5H1.75a.75.75 0 0 1-.75-.75Z"
+            />
+          </svg>
+        </button>
+        <ul class="nav__links" id="nav-links">
+          <li><a class="nav__link" href="#pillars">Pillars</a></li>
+          <li><a class="nav__link" href="#openbydesign">Open By Design</a></li>
+          <li><a class="nav__link" href="#erafidelity">Era fidelity</a></li>
+          <li>
+            <a
+              class="nav__link"
+              href="https://github.com/legacyofmondain"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >
+          </li>
+        </ul>
+      </div>
+    </header>
 
-      <section>
-        <p class="objective">
-          A journey back to Britannia free of the influence of Mythic Entertainment and Broadsword —
-          and then beyond anything EA itself ever shipped, built in the open and shaped by its
-          community.
+    <main id="top">
+      <section class="hero container">
+        <div class="hero__logo reveal">
+          <img src="/favicon.svg" alt="The Legacy of Mondain ankh" width="104" height="104" />
+        </div>
+        <p class="hero__eyebrow reveal" style="--d: 120ms">
+          <span aria-hidden="true">🚧</span> Under construction — the shard is not online yet
         </p>
+        <h1 class="hero__title reveal" style="--d: 200ms">Legacy of <em>Mondain</em></h1>
+        <p class="hero__sub reveal" style="--d: 280ms">
+          A journey back to Britannia free of the influence of Mythic Entertainment and Broadsword —
+          and then <strong>beyond anything EA itself ever shipped</strong>, built in the open and
+          shaped by its community.
+        </p>
+        <p class="hero__invite reveal" style="--d: 540ms">
+          The forge is open — whether you write code, hunt era inaccuracies, patch the original
+          client, or simply play with an honest heart, the shard is built from people who show up.
+        </p>
+        <div class="cta reveal" style="--d: 380ms">
+          <a
+            class="cta__btn cta__btn--primary"
+            href="https://github.com/legacyofmondain"
+            target="_blank"
+            rel="noopener"
+          >
+            <svg class="cta__icon" viewBox="0 0 16 16" width="26" height="26" aria-hidden="true">
+              <path
+                fill="currentColor"
+                d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27s1.36.09 2 .27c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0 0 16 8c0-4.42-3.58-8-8-8Z"
+              />
+            </svg>
+            <span>
+              <span class="cta__label">Contribute on GitHub</span>
+              <span class="cta__meta">github.com/legacyofmondain</span>
+            </span>
+          </a>
+          <!-- <a href="#" class="cta__btn" rel="noopener"><span><span class="cta__label">Join the Discord</span><span class="cta__meta">Community &amp; support</span></span></a> -->
+        </div>
       </section>
 
-      <p class="construction">
-        <span class="sign" aria-hidden="true">🚧</span>
-        <span
-          ><strong>Under construction</strong> — the shard is not online yet. This site is just the
-          front door of a forge that is still burning.</span
-        >
-      </p>
-
-      <section>
-        <h2>How we intend to do it</h2>
-        <ul class="pillars">
-          <li>
-            <span class="pillar-emoji" aria-hidden="true">🤝</span>
-            <strong>Altruism</strong>
+      <section class="section container" id="pillars">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow">Pillars</p>
+          <h2>How we intend to do it</h2>
+        </header>
+        <ul class="cards">
+          <li class="card" data-reveal>
+            <span class="card__emoji" aria-hidden="true">🤝</span>
+            <h3>Altruism</h3>
             <p>Every system is inspectable and yours to improve.</p>
             <p>We share our efforts to improve server emulation with the ModernUO community.</p>
           </li>
-          <li>
-            <span class="pillar-emoji" aria-hidden="true">🧝</span>
-            <strong>Mondain's Legacy &amp; Publish 43 Recreation</strong>
+          <li class="card" data-reveal>
+            <span class="card__emoji" aria-hidden="true">🧝</span>
+            <h3>Mondain's Legacy &amp; Publish 43 Recreation</h3>
             <p>
               Emulating it faithfully — before the influence of Mythic and Broadsword made the game
               even more inconsistent.
@@ -54,24 +123,24 @@
               Full Mondain's Legacy support with extra features and quality-of-life improvements.
             </p>
           </li>
-          <li>
-            <span class="pillar-emoji" aria-hidden="true">⚖️</span>
-            <strong>Fair Play</strong>
+          <li class="card" data-reveal>
+            <span class="card__emoji" aria-hidden="true">⚖️</span>
+            <h3>Fair Play</h3>
             <p>
               Actively keeping out the bots, scripters and unattended farming that ruin the game.
             </p>
           </li>
-          <li>
-            <span class="pillar-emoji" aria-hidden="true">🖥️</span>
-            <strong>Client 5.0.9.1</strong>
+          <li class="card" data-reveal>
+            <span class="card__emoji" aria-hidden="true">🖥️</span>
+            <h3>Client 5.0.9.1</h3>
             <p>Server emulation through ModernUO, adjusted to support the original client.</p>
             <p>
               Players may use the original and Third Dawn clients for purely nostalgic purposes.
             </p>
           </li>
-          <li>
-            <span class="pillar-emoji" aria-hidden="true">🕰️</span>
-            <strong>Modern Client with Era Consistency</strong>
+          <li class="card" data-reveal>
+            <span class="card__emoji" aria-hidden="true">🕰️</span>
+            <h3>Modern Client with Era Consistency</h3>
             <p>
               Keeping ClassicUO consistent with the era and disabling features that break immersion.
             </p>
@@ -79,18 +148,23 @@
         </ul>
       </section>
 
-      <section>
-        <h2>Why contribute here</h2>
-        <p class="section-note">
-          Two respected shards already serve the Mondain's Legacy era —
-          <a href="https://www.uogdemise.com/" target="_blank" rel="noopener">UOG Demise</a>
-          and
-          <a href="https://www.uocrossroads.net/" target="_blank" rel="noopener">The Crossroads</a>
-          — and each has earned its community. What nobody offers yet is a shard whose code you can
-          actually stand on. That's the gap we're here to close, and it's why your work here
-          outlives your time here.
-        </p>
-        <div class="compare">
+      <section class="section container" id="openbydesign">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow">Open by design</p>
+          <h2>Why contribute here</h2>
+          <p class="section-note">
+            Two respected shards already serve the Mondain's Legacy era —
+            <a href="https://www.uogdemise.com/" target="_blank" rel="noopener">UOG Demise</a>
+            and
+            <a href="https://www.uocrossroads.net/" target="_blank" rel="noopener"
+              >The Crossroads</a
+            >
+            — and each has earned its community. What nobody offers yet is a shard whose code you
+            can actually stand on. That's the gap we're here to close, and it's why your work here
+            outlives your time here.
+          </p>
+        </header>
+        <div class="compare" data-reveal>
           <table>
             <thead>
               <tr>
@@ -184,15 +258,18 @@
         </div>
       </section>
 
-      <section>
-        <h2>The client, as it was</h2>
-        <p class="section-note">
-          Recent client builds carry features Britannia never had in 2005 — buttons that don't
-          belong, menus from games that came later. Our ClassicUO fork is stripped back to what the
-          5.0.9.1 client actually was, and the differences are felt everywhere:
-        </p>
-        <ul class="pillars era">
-          <li>
+      <section class="section container" id="erafidelity">
+        <header class="section__head" data-reveal>
+          <p class="eyebrow">Era fidelity</p>
+          <h2>Britannia, as it was</h2>
+          <p class="section-note">
+            Recent client builds carry features Britannia never had in 2005 — buttons that don't
+            belong, menus from games that came later. Our ClassicUO fork is stripped back to what
+            the 5.0.9.1 client actually was, and the differences are felt everywhere:
+          </p>
+        </header>
+        <ul class="cards era">
+          <li class="card" data-reveal>
             <figure class="shot">
               <img
                 src="/src/assets/screenshots/splash-screen-restored.jpg"
@@ -211,13 +288,13 @@
                 loading="lazy"
               />
             </figure>
-            <strong>Restored intro &amp; splash</strong>
+            <h3>Restored intro &amp; splash</h3>
             <p>
               The classic splash screen loads first, and the Origin and EA logos with the intro
               video — subtitled — play again, exactly as memory says they should.
             </p>
           </li>
-          <li>
+          <li class="card" data-reveal>
             <figure class="shot">
               <img
                 src="/src/assets/screenshots/improved-character-creation.jpg"
@@ -227,13 +304,13 @@
                 loading="lazy"
               />
             </figure>
-            <strong>Varied new characters</strong>
+            <h3>Varied new characters</h3>
             <p>
               New characters get random clothing and hair colors and styles that make sense — no
               more identical-looking newcomers!
             </p>
           </li>
-          <li>
+          <li class="card" data-reveal>
             <figure class="shot">
               <img
                 src="/src/assets/screenshots/cleaned-top-bar.png"
@@ -253,7 +330,7 @@
                 loading="lazy"
               />
             </figure>
-            <strong>Clean top bar &amp; old-style options</strong>
+            <h3>Clean top bar &amp; old-style options</h3>
             <p>
               The top bar is cleaned of stats, debug and the non-working <code>&lt;?&gt;</code>
               button — and the options screen matches the original client gumps style, with a stats
@@ -262,95 +339,116 @@
             </p>
           </li>
         </ul>
-      </section>
 
-      <section>
-        <h2>The towns, as they were</h2>
-        <p class="section-note">
-          Old Haven, Magincia and Luna come back with their era maps and NPCs restored — the exact
-          Britannia that Publish 43 shipped, ready to walk again.
-        </p>
-        <div class="towns-gallery">
-          <figure>
-            <img
-              src="/src/assets/screenshots/old-haven.jpg"
-              alt="Old Haven restored — the stone keep with its rugs, banners, ankh statue and fountain"
-              width="1200"
-              height="729"
-              loading="lazy"
-            />
-          </figure>
-          <figure>
-            <img
-              src="/src/assets/screenshots/old-magincia.jpg"
-              alt="Magincia restored — the sandstone mansion and its halls as the era left them"
-              width="1200"
-              height="729"
-              loading="lazy"
-            />
-          </figure>
-          <figure>
-            <img
-              src="/src/assets/screenshots/old-luna.jpg"
-              alt="Luna restored — the market square with its vendors and guildmistresses"
-              width="1200"
-              height="734"
-              loading="lazy"
-            />
-          </figure>
+        <div class="subsection" id="towns" data-reveal>
+          <h3 class="subhead">The towns, as they were</h3>
+          <p class="section-note">
+            Old Haven, Magincia and Luna come back with their era maps and NPCs restored — the exact
+            Britannia that Publish 43 shipped, ready to walk again.
+          </p>
+          <div class="gallery towns-gallery" data-reveal>
+            <figure>
+              <img
+                src="/src/assets/screenshots/old-haven.jpg"
+                alt="Old Haven restored — the stone keep with its rugs, banners, ankh statue and fountain"
+                width="1200"
+                height="729"
+                loading="lazy"
+              />
+            </figure>
+            <figure>
+              <img
+                src="/src/assets/screenshots/old-magincia.jpg"
+                alt="Magincia restored — the sandstone mansion and its halls as the era left them"
+                width="1200"
+                height="729"
+                loading="lazy"
+              />
+            </figure>
+            <figure>
+              <img
+                src="/src/assets/screenshots/old-luna.jpg"
+                alt="Luna restored — the market square with its vendors and guildmistresses"
+                width="1200"
+                height="734"
+                loading="lazy"
+              />
+            </figure>
+          </div>
+        </div>
+
+        <div class="subsection" id="third-dawn" data-reveal>
+          <h3 class="subhead">Third Dawn client, kept alive</h3>
+          <p class="section-note">
+            Nostalgia is part of the deal, even if this client wasn't loved by most — the original
+            and Third Dawn clients still connect, so you can see Britannia the way players did back
+            then.
+          </p>
+          <div class="gallery" data-reveal>
+            <figure>
+              <img
+                src="/src/assets/screenshots/third-dawn-client-1.jpg"
+                alt="The Third Dawn client in-game, with its era-styled paper journal and status gump"
+                width="1040"
+                height="495"
+                loading="lazy"
+              />
+            </figure>
+            <figure>
+              <img
+                src="/src/assets/screenshots/third-dawn-client-2.jpg"
+                alt="Another view of Britannia through the Third Dawn client"
+                width="1040"
+                height="495"
+                loading="lazy"
+              />
+            </figure>
+          </div>
         </div>
       </section>
+    </main>
 
-      <section>
-        <h2>Third Dawn client, kept alive</h2>
-        <p class="section-note">
-          Nostalgia is part of the deal, even if this client wasn't loved by most — the original and
-          Third Dawn clients still connect, so you can see Britannia the way players did back then.
+    <footer>
+      <div class="container footer__inner">
+        <p class="footer__brand">
+          <img src="/favicon.svg" alt="" width="22" height="22" />
+          Legacy of Mondain
         </p>
-        <div class="dawn-gallery">
-          <figure>
-            <img
-              src="/src/assets/screenshots/third-dawn-client-1.jpg"
-              alt="The Third Dawn client in-game, with its era-styled paper journal and status gump"
-              width="1040"
-              height="495"
-              loading="lazy"
-            />
-          </figure>
-          <figure>
-            <img
-              src="/src/assets/screenshots/third-dawn-client-2.jpg"
-              alt="Another view of Britannia through the Third Dawn client"
-              width="1040"
-              height="495"
-              loading="lazy"
-            />
-          </figure>
-        </div>
-      </section>
-
-      <section class="join">
-        <h2>The forge is open</h2>
-        <p class="section-note">
-          Whether you write code, hunt era inaccuracies, patch the original client, or simply play
-          with an honest heart — the shard is built from people who show up.
-        </p>
-        <div class="cta">
-          <a href="https://github.com/legacyofmondain" target="_blank" rel="noopener"
-            >Contribute on GitHub</a
-          >
-          <!-- <a href="#" rel="noopener">Join the Discord</a> -->
-        </div>
-      </section>
-
-      <footer>
         <p class="attribution">
           Artwork © 2005 Electronic Arts Inc.
           <cite>Ultima Online</cite> and <cite>Mondain's Legacy</cite> are trademarks of Electronic
           Arts. This is a non-commercial fan project, unaffiliated with EA. Other shards are named
           respectfully for comparison. Art sourced via the Codex of Ultima Wisdom wiki.
         </p>
-      </footer>
-    </div>
+      </div>
+    </footer>
+
+    <script>
+      const toggle = document.querySelector(".nav__toggle");
+      const links = document.getElementById("nav-links");
+      toggle.addEventListener("click", () => {
+        const open = links.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", String(open));
+      });
+      links.addEventListener("click", (event) => {
+        if (event.target.closest("a")) {
+          links.classList.remove("is-open");
+          toggle.setAttribute("aria-expanded", "false");
+        }
+      });
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          for (const entry of entries) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-in");
+              observer.unobserve(entry.target);
+            }
+          }
+        },
+        { threshold: 0.12 },
+      );
+      document.querySelectorAll("[data-reveal]").forEach((el) => observer.observe(el));
+    </script>
   </body>
 </html>
